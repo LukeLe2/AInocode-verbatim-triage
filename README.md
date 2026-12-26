@@ -6,6 +6,8 @@ A no-code prompt workflow designed to filter raw customer reviews and verbatims 
 Basic keyword and rating filters often miss whether a comment is actually usable. This workflow uses a structured NotebookLM prompt to separate actionable price/product mentions from generic praise, complaints, or ambiguous references.
 
 ## What It Extracts
+![Uploading Gemini_Generated_Image.jpeg…]()
+
 - **Actionability flag:** Keep only comments where a concrete follow-up is possible.
 - **Brand & product identification:** Normalize the referenced item when clearly identifiable.
 - **Exact price:** Capture the stated price and currency without inventing missing values.
