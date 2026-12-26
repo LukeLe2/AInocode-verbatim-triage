@@ -12,6 +12,8 @@ Basic keyword and rating filters often miss whether a comment is actually usable
 - **Brand & product identification:** Normalize the referenced item when clearly identifiable.
 - **Exact price:** Capture the stated price and currency without inventing missing values.
 - **Context & limitations:** Note ambiguities or missing fields instead of guessing.
+<img width="1344" height="756" alt="Gemini_Generated_Image (1)" src="https://github.com/user-attachments/assets/4c3d3ba1-7ac3-4477-b67f-a981c5646596" />
+
 
 ## Repository Contents
 - `prompts/notebooklm_verbatim_triage.md` — Copy-pasteable prompt and output rules.
