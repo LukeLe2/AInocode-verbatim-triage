@@ -23,3 +23,4 @@ Basic keyword and rating filters often miss whether a comment is actually usable
 ## Notes & Scope
 - **No-code / non-reproducible benchmark:** Any daily time savings (such as reported multi-hour reductions across teams or later native product integration) are context-dependent estimates and not measured by scripts in this repository.
 - **Sanitized:** All examples are synthetic and contain no proprietary data.
+<img width="1344" height="756" alt="Gemini_Generated_Image" src="https://github.com/user-attachments/assets/3feb12b1-f540-48de-9156-0b84013d6307" />
