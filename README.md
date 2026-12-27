@@ -16,7 +16,7 @@ Basic keyword and rating filters often miss whether a comment is actually usable
 
 ## Downstream Activation: Daily Pricing Manager Digest
 Actionable items are compiled into a concise daily digest for Pricing Managers, surfacing only the exploitable quote in bold alongside normalized SKU metadata and follow-up actions.
-<img width="1344" height="756" alt="Actionable Verbatims Digest Email" src="TON_LIEN_GITHUB_ICI" />
+<img width="1344" height="756" alt="Gemini_Generated_Image" src="https://github.com/user-attachments/assets/3feb12b1-f540-48de-9156-0b84013d6307" />
 
 ## Repository Contents
 - `prompts/notebooklm_verbatim_triage.md` — Copy-pasteable prompt and output rules.
@@ -26,4 +26,4 @@ Actionable items are compiled into a concise daily digest for Pricing Managers, 
 ## Notes & Scope
 - **No-code / non-reproducible benchmark:** Any daily time savings (such as reported multi-hour reductions across teams or later native product integration) are context-dependent estimates and not measured by scripts in this repository.
 - **Sanitized:** All examples are synthetic and contain no proprietary data.
-<img width="1344" height="756" alt="Gemini_Generated_Image" src="https://github.com/user-attachments/assets/3feb12b1-f540-48de-9156-0b84013d6307" />
+
